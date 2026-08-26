@@ -10,9 +10,12 @@ public class Main {
 
             if(command != null && command.trim().equals("exit"))
                 break;
+            else if(command.trim().startsWith("echo"))
+                System.out.println(command.trim().substring(5));
             else
-                System.out.println(command+": command not found");
-            }
+                System.out.println(command+": command not found" );
+            
+        }
     
     }
 }
